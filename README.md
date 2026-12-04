@@ -1,8 +1,8 @@
-# NMC Olympiad Past Papers · NTIC
+# NMC Olympiad Past Papers · Gureba
 
 A free archive of the original question papers of the Nigerian Mathematics and Science Olympiads,
 set by the National Mathematical Centre (NMC), Abuja, from 2013 to 2021/22.
-A public service of **Nigerian Tulip International Colleges (NTIC)**.
+**Gureba** – from a maths teacher.
 
 - 103 question papers (plus 3 extra versions) in 9 subjects: Junior and Senior Maths, Physics, Chemistry,
   Biology, Junior Science, Informatics, Junior and Senior Informatics
@@ -15,6 +15,7 @@ A public service of **Nigerian Tulip International Colleges (NTIC)**.
 | Path | Contents |
 | --- | --- |
 | `index.html` | The whole website in one file. It also works offline when opened from this folder. |
+| `question-bank/` | The NMC Olympiad Archive: 3241 questions with checked answers and worked solutions (one file) |
 | `papers/<season>/` | 106 single papers as PDF. Each file name starts with the exam date: `DD-MM-YYYY-NMC-season-round-subject.pdf`. A date of `00-00` means that no date is printed on the surviving copy. |
 | `books/` | 9 subject books as PDF |
 | `thumbs.jpg` | First-page previews used by the website (one image) |
@@ -30,7 +31,7 @@ A public service of **Nigerian Tulip International Colleges (NTIC)**.
      (1) `index.html`, `README.md`, `.nojekyll`, `thumbs.jpg`, `books/` and `papers/2013` to `papers/2015-16`;
      (2) `papers/2016-17` to `papers/2021-22`. Drag the folders themselves so that the folder structure is kept.
 3. Open **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and save.
-4. After a minute the site is live at `https://ntic-olympiad.github.io/nmc-past-papers/`.
+4. After a minute the site is live at `https://<organisation>.github.io/nmc-past-papers/`.
 
 ## Notes
 
