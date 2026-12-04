@@ -31,7 +31,7 @@ set by the National Mathematical Centre (NMC), Abuja, from 2013 to 2021/22.
      (1) `index.html`, `README.md`, `.nojekyll`, `thumbs.jpg`, `books/` and `papers/2013` to `papers/2015-16`;
      (2) `papers/2016-17` to `papers/2021-22`. Drag the folders themselves so that the folder structure is kept.
 3. Open **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and save.
-4. After a minute the site is live at `https://<organisation>.github.io/nmc-past-papers/`.
+4. After a minute the site is live at `https://gureba-maths.github.io/nmc-past-papers/`.
 
 ## Notes
 
